@@ -1,0 +1,14 @@
+# Ignore large data files
+data/*.csv
+dashboards/*.pbix
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
